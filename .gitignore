@@ -1,0 +1,13 @@
+*
+/*
+!.gitignore
+!Assets
+!Assets/
+!Assets/Scripts
+!Assets/Scripts/**
+*.config
+*.xml
+*.csproj.lscache
+Assembly-CSharp.csproj.lscache
+*.meta
+*.asset
