@@ -4,7 +4,7 @@
 !Assets
 !Assets/
 !Assets/Scripts
-!Assets/Scripts/**
+!Assets/Scripts/CellularAutomata*.cs
 *.config
 *.xml
 *.csproj.lscache
